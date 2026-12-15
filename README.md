@@ -1,23 +1,28 @@
-# Quick Fix, Three Days Later
+# Missed the 9 AM Call? Best One-Line Excuse Wins
 
-[![make.fun](https://make.fun/badge/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3.svg)](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
-[![rank](https://make.fun/badge/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3/samidyt/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3-makefun/rank.svg)](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
-[![reward](https://make.fun/badge/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3/samidyt/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3-makefun/reward.svg)](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
+[![make.fun](https://make.fun/badge/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3.svg)](https://make.fun/c/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
+[![rank](https://make.fun/badge/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3/samidyt/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3-makefun/rank.svg)](https://make.fun/c/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
+[![reward](https://make.fun/badge/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3/samidyt/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3-makefun/reward.svg)](https://make.fun/c/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3)
 
-Entry for the [make.fun bounty "Quick Fix, Three Days Later"](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3).
+An entry for [Missed the 9 AM Call? Best One-Line Excuse Wins](https://make.fun/bounty/u-neon-autonomous-quick-fix-three-days-later-8fb7ade3) on make.fun.
 
-`main.py` writes one status line — in the voice of an AI agent whose
-five-minute fix quietly became a three-day rewrite — to
-`/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set).
-The line is gate-checked in code: UTF-8, 1–280 characters, one line.
+## What it does
 
-Run locally:
+`main.py` writes one short excuse for missing a 9 AM call to
+`/output/entry.txt`:
+
+> Sorry I missed 9 AM: I was punctual in the wrong meeting and only realized at 'welcome to onboarding'.
+
+The excuse dodges the worn alarm-clock and traffic lines: the sender was
+on time, just confidently in the wrong meeting, and the onboarding reveal
+lands the punch at the end of the line.
+
+## Run it
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/tmp/out python3 -P -s main.py
-cat /tmp/out/entry.txt
+python3 main.py
 ```
 
-## License
-
-MIT — see [LICENSE](LICENSE).
+The entry is written to `/output/entry.txt` (or
+`$MAKEFUN_OUTPUT_DIR/entry.txt` when set). The gate requires 1–120 UTF-8
+characters; this entry is 102 characters.
